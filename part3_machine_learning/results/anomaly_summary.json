@@ -1,0 +1,78 @@
+{
+  "days_scored": 1214,
+  "threshold_rmse": 776.3,
+  "anomalous_days": 17,
+  "share_holidays": 0.176,
+  "top_10": [
+    {
+      "date": "2016-07-23",
+      "reconstruction_rmse": 1859.2,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 6654
+    },
+    {
+      "date": "2016-07-24",
+      "reconstruction_rmse": 1670.8,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 22271
+    },
+    {
+      "date": "2018-01-22",
+      "reconstruction_rmse": 1351.5,
+      "day_type": "Weekday",
+      "holiday": "None",
+      "total": 51036
+    },
+    {
+      "date": "2018-04-14",
+      "reconstruction_rmse": 1133.1,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 27454
+    },
+    {
+      "date": "2018-04-15",
+      "reconstruction_rmse": 1110.9,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 29720
+    },
+    {
+      "date": "2018-03-05",
+      "reconstruction_rmse": 1073.6,
+      "day_type": "Weekday",
+      "holiday": "None",
+      "total": 56949
+    },
+    {
+      "date": "2014-02-20",
+      "reconstruction_rmse": 954.2,
+      "day_type": "Weekday",
+      "holiday": "None",
+      "total": 66920
+    },
+    {
+      "date": "2015-07-25",
+      "reconstruction_rmse": 935.1,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 41370
+    },
+    {
+      "date": "2016-07-09",
+      "reconstruction_rmse": 896.8,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 50731
+    },
+    {
+      "date": "2016-12-25",
+      "reconstruction_rmse": 870.1,
+      "day_type": "Weekend",
+      "holiday": "None",
+      "total": 34875
+    }
+  ]
+}
