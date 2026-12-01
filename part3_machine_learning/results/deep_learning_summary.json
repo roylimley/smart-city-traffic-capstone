@@ -1,0 +1,29 @@
+{
+  "metrics": {
+    "mae": 259.3183,
+    "rmse": 400.3743,
+    "r2": 0.9592,
+    "epochs": 131.0,
+    "train_seconds": 10.1571
+  },
+  "shap_method": "Monte-Carlo permutation sampling of Shapley values (100 orderings x background rows per hour explained)",
+  "shap_additivity_error": 0.0,
+  "top_features": {
+    "hour_cos": 1536.2,
+    "hour_sin": 432.0,
+    "hour": 297.5,
+    "is_workday": 179.8,
+    "day_of_week_cos": 179.5,
+    "weather_Clear": 150.4,
+    "weather_Rain": 124.4,
+    "weather_Clouds": 119.1,
+    "month_sin": 108.0,
+    "is_weekend": 102.2
+  },
+  "grouped_importance_pct": {
+    "hour of day": 71.9,
+    "day type (weekday/weekend/holiday)": 19.1,
+    "season (month)": 3.8,
+    "weather and temperature": 5.2
+  }
+}
