@@ -1,0 +1,11 @@
+holiday,holiday_date,holiday_avg_volume,same_weekday_avg_volume,pct_difference
+Labor Day,2013-09-02,2438.0,3359.0,-27.4
+Labor Day,2015-09-07,2430.0,3383.0,-28.2
+Labor Day,2016-09-05,2152.0,3279.0,-34.4
+Labor Day,2017-09-04,2395.0,3413.0,-29.8
+Labor Day,2018-09-03,2324.0,3327.0,-30.2
+New Years Day,2013-01-01,1659.0,3440.0,-51.8
+New Years Day,2014-01-01,1637.0,3724.0,-56.0
+New Years Day,2016-01-01,1832.0,3564.0,-48.6
+New Years Day,2017-01-02,2091.0,3413.0,-38.7
+New Years Day,2018-01-01,1749.0,3327.0,-47.4

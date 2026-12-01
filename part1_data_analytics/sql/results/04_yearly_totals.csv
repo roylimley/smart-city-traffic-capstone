@@ -1,0 +1,7 @@
+year,total_volume_raw_rows,total_volume_unique_hours,change_vs_prev_year,pct_change_vs_prev_year,direction,hours_covered,pct_of_year_covered,avg_volume_per_hour,avg_change_vs_prev_year
+2012,8208767,6785754,,,-,2103,23.9,3226.7,
+2013,28177412,24139878,17354124,255.7,Increase,7294,83.3,3309.6,82.9
+2014,15731289,14718915,-9420963,-39.0,Decrease,4501,51.4,3270.1,-39.5
+2015,14181206,11706145,-3012770,-20.5,Decrease,3593,41.0,3258.0,-12.1
+2016,29494821,25032183,13326038,113.8,Increase,7838,89.2,3193.7,-64.3
+2017,35428156,29420221,4388038,17.5,Increase,8713,99.5,3376.6,182.9
