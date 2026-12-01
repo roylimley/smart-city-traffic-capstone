@@ -1,0 +1,4 @@
+model,mae,rmse,r2,train_seconds
+v1 linear_regression,797.53,1024.5542,0.7329,0.0487
+v2 random_forest,238.262,377.6006,0.9637,3.9486
+v3 hist_gradient_boosting,238.1777,373.7267,0.9645,1.8329

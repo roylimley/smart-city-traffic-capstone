@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,roc_auc,train_seconds
+v1 logistic_regression,0.9503,0.7041,0.9697,0.8158,0.9905,0.1363
+v2 random_forest,0.9885,0.9221,0.9818,0.951,0.9986,0.9011
+v3 hist_gradient_boosting,0.9912,0.956,0.9666,0.9613,0.9988,0.8104
