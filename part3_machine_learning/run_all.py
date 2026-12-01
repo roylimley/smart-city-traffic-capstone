@@ -5,7 +5,7 @@ Usage (from the repository root, after part2_python/pipeline.py has run):
     python part3_machine_learning/run_all.py --steps train unsupervised
     python part3_machine_learning/run_all.py --debug
 
-Steps: train, unsupervised, deep, anomaly, recommend, monitor
+Steps: train, unsupervised, deep, anomaly, recommend, monitor, fairness
 Logging is configured only here: console + part3_machine_learning/logs/part3.log
 """
 from __future__ import annotations
@@ -20,7 +20,7 @@ sys.path.insert(0, str(HERE / "src"))
 sys.path.insert(0, str(HERE))
 
 logger = logging.getLogger(__name__)
-STEPS = ["train", "unsupervised", "deep", "anomaly", "recommend", "monitor"]
+STEPS = ["train", "unsupervised", "deep", "anomaly", "recommend", "monitor", "fairness"]
 
 
 def setup_logging(debug: bool) -> None:
@@ -67,6 +67,9 @@ def main(argv=None) -> int:
         if "monitor" in args.steps:
             from monitoring import monitor
             monitor.run(df)
+        if "fairness" in args.steps:
+            import fairness
+            fairness.run(df)
     except (FileNotFoundError, ValueError, KeyError, OSError) as exc:
         logger.error("Part 3 run stopped: %s", exc, exc_info=True)
         return 1

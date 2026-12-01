@@ -1,0 +1,17 @@
+dimension,group,hours,mae,mape_pct_daytime,risk_positives,risk_recall,risk_f1
+day_type,Holiday,264,507.6,23.4,25,0.92,0.885
+day_type,Weekday,5936,208.2,5.0,812,0.984,0.976
+day_type,Weekend,2513,280.7,9.6,152,0.882,0.896
+time_of_day,Evening,1819,276.8,7.0,37,0.459,0.453
+time_of_day,Evening peak,1453,303.0,6.1,261,0.985,0.983
+time_of_day,Midday,1820,239.2,5.3,350,0.986,0.98
+time_of_day,Morning peak,1446,331.6,9.8,341,0.988,0.981
+time_of_day,Night,2175,99.6,,0,,
+weather_group,Clear/cloudy,6043,237.4,6.7,0,,
+weather_group,Low visibility,803,226.1,7.8,372,0.96,0.977
+weather_group,Rain/drizzle,1020,216.9,5.3,225,0.956,0.968
+weather_group,Severe (snow/storm),847,280.6,9.8,392,0.98,0.943
+season,Autumn,2176,252.6,7.5,232,0.94,0.965
+season,Spring,2195,204.3,5.5,206,0.976,0.969
+season,Summer,2201,222.2,5.9,192,0.995,0.974
+season,Winter,2141,274.7,8.8,359,0.964,0.948

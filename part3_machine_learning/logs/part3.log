@@ -1,0 +1,5 @@
+2026-12-01 13:26:39 | INFO     | common | Proxy label high_risk: 3917 positives (9.7% of hours) - NOT real accident data
+2026-12-01 13:26:39 | INFO     | common | Loaded feature table traffic_features.csv: 40575 rows x 57 columns
+2026-12-01 13:26:39 | INFO     | common | Time-based split: train 25329 rows (to 2016-12-31), test 8713 rows (2017), production 6533 rows (2018)
+2026-12-01 13:26:40 | INFO     | fairness | Error by segment saved; overall MAE 238, worst group day_type=Holiday (MAE 508, 2.1x overall)
+2026-12-01 13:26:40 | INFO     | __main__ | Part 3 steps finished: fairness

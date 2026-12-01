@@ -4,7 +4,7 @@
     "rmse": 400.3743,
     "r2": 0.9592,
     "epochs": 131.0,
-    "train_seconds": 10.1571
+    "train_seconds": 10.8468
   },
   "shap_method": "Monte-Carlo permutation sampling of Shapley values (100 orderings x background rows per hour explained)",
   "shap_additivity_error": 0.0,

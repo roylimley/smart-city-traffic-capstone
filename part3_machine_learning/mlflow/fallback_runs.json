@@ -1,0 +1,292 @@
+[
+  {
+    "run_id": "2a20b1f934cd4c5a",
+    "experiment": "smart-city-traffic",
+    "run_name": "classification_v1_logistic_regression",
+    "start_time": "2026-12-01 13:25:50",
+    "params": {
+      "algorithm": "logistic_regression",
+      "n_features": 32,
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "metrics": {
+      "accuracy": 0.9503,
+      "precision": 0.7041,
+      "recall": 0.9697,
+      "f1": 0.8158,
+      "roc_auc": 0.9905,
+      "train_seconds": 0.0833
+    },
+    "tags": {
+      "task": "classification",
+      "target": "high_risk (proxy)",
+      "version": "v1",
+      "data_sha256_12": "9a214f9c9873"
+    },
+    "artifacts": [
+      "model:risk_classifier_logistic_regression"
+    ],
+    "end_time": "2026-12-01 13:25:50"
+  },
+  {
+    "run_id": "1403fc07e5d441a3",
+    "experiment": "smart-city-traffic",
+    "run_name": "classification_v2_random_forest",
+    "start_time": "2026-12-01 13:25:51",
+    "params": {
+      "algorithm": "random_forest",
+      "n_features": 32,
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 10,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 200,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "metrics": {
+      "accuracy": 0.9885,
+      "precision": 0.9221,
+      "recall": 0.9818,
+      "f1": 0.951,
+      "roc_auc": 0.9986,
+      "train_seconds": 0.8437
+    },
+    "tags": {
+      "task": "classification",
+      "target": "high_risk (proxy)",
+      "version": "v2",
+      "data_sha256_12": "9a214f9c9873"
+    },
+    "artifacts": [
+      "model:risk_classifier_random_forest"
+    ],
+    "end_time": "2026-12-01 13:25:51"
+  },
+  {
+    "run_id": "f9b7737a74e14222",
+    "experiment": "smart-city-traffic",
+    "run_name": "classification_v3_hist_gradient_boosting",
+    "start_time": "2026-12-01 13:25:51",
+    "params": {
+      "algorithm": "hist_gradient_boosting",
+      "n_features": 32,
+      "categorical_features": "from_dtype",
+      "class_weight": null,
+      "early_stopping": "auto",
+      "interaction_cst": null,
+      "l2_regularization": 0.0,
+      "learning_rate": 0.06,
+      "loss": "log_loss",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 400,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 20,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "metrics": {
+      "accuracy": 0.9912,
+      "precision": 0.956,
+      "recall": 0.9666,
+      "f1": 0.9613,
+      "roc_auc": 0.9988,
+      "train_seconds": 0.7093
+    },
+    "tags": {
+      "task": "classification",
+      "target": "high_risk (proxy)",
+      "version": "v3",
+      "data_sha256_12": "9a214f9c9873"
+    },
+    "artifacts": [
+      "model:risk_classifier_hist_gradient_boosting"
+    ],
+    "end_time": "2026-12-01 13:25:51"
+  },
+  {
+    "run_id": "ce993890ab07446f",
+    "experiment": "smart-city-traffic",
+    "run_name": "regression_v1_linear_regression",
+    "start_time": "2026-12-01 13:25:52",
+    "params": {
+      "algorithm": "linear_regression",
+      "n_features": 32,
+      "copy_X": true,
+      "fit_intercept": true,
+      "n_jobs": null,
+      "positive": false,
+      "tol": 1e-06
+    },
+    "metrics": {
+      "mae": 797.53,
+      "rmse": 1024.5542,
+      "r2": 0.7329,
+      "train_seconds": 0.0345
+    },
+    "tags": {
+      "task": "regression",
+      "target": "traffic_volume",
+      "version": "v1",
+      "data_sha256_12": "9a214f9c9873"
+    },
+    "artifacts": [
+      "model:volume_regressor_linear_regression"
+    ],
+    "end_time": "2026-12-01 13:25:52"
+  },
+  {
+    "run_id": "ef0907ad39ce4607",
+    "experiment": "smart-city-traffic",
+    "run_name": "regression_v2_random_forest",
+    "start_time": "2026-12-01 13:25:56",
+    "params": {
+      "algorithm": "random_forest",
+      "n_features": 32,
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": 16,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 150,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "metrics": {
+      "mae": 238.262,
+      "rmse": 377.6006,
+      "r2": 0.9637,
+      "train_seconds": 3.9012
+    },
+    "tags": {
+      "task": "regression",
+      "target": "traffic_volume",
+      "version": "v2",
+      "data_sha256_12": "9a214f9c9873"
+    },
+    "artifacts": [
+      "model:volume_regressor_random_forest"
+    ],
+    "end_time": "2026-12-01 13:25:56"
+  },
+  {
+    "run_id": "f186d161fafe4012",
+    "experiment": "smart-city-traffic",
+    "run_name": "regression_v3_hist_gradient_boosting",
+    "start_time": "2026-12-01 13:25:58",
+    "params": {
+      "algorithm": "hist_gradient_boosting",
+      "n_features": 32,
+      "categorical_features": "from_dtype",
+      "early_stopping": "auto",
+      "interaction_cst": null,
+      "l2_regularization": 0.0,
+      "learning_rate": 0.06,
+      "loss": "squared_error",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 500,
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "quantile": null,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "metrics": {
+      "mae": 238.1777,
+      "rmse": 373.7267,
+      "r2": 0.9645,
+      "train_seconds": 1.6962
+    },
+    "tags": {
+      "task": "regression",
+      "target": "traffic_volume",
+      "version": "v3",
+      "data_sha256_12": "9a214f9c9873"
+    },
+    "artifacts": [
+      "model:volume_regressor_hist_gradient_boosting"
+    ],
+    "end_time": "2026-12-01 13:25:58"
+  },
+  {
+    "run_id": "6a147843ce5041bb",
+    "experiment": "smart-city-traffic",
+    "run_name": "regression_v4_neural_network",
+    "start_time": "2026-12-01 13:26:15",
+    "params": {
+      "algorithm": "MLPRegressor",
+      "hidden_layers": "128-64-32",
+      "activation": "relu",
+      "alpha": 0.001,
+      "batch_size": 256,
+      "early_stopping": true
+    },
+    "metrics": {
+      "mae": 259.3183,
+      "rmse": 400.3743,
+      "r2": 0.9592,
+      "epochs": 131.0,
+      "train_seconds": 10.8468
+    },
+    "tags": {
+      "task": "regression",
+      "target": "traffic_volume",
+      "version": "v4"
+    },
+    "artifacts": [
+      "model:volume_regressor_neural_network"
+    ],
+    "end_time": "2026-12-01 13:26:15"
+  }
+]
