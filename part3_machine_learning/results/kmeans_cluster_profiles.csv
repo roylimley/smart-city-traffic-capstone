@@ -1,0 +1,5 @@
+cluster,hours,avg_volume,congested_pct,avg_hour,workday_pct,avg_severity,avg_temp_c,snow_pct,rain_pct,low_vis_pct,label
+1,13446,5336.674,0.414,12.124,1.0,0.342,10.253,0.0,0.118,0.125,"congested peak, midday, workday, mild"
+2,4600,3080.028,0.096,23.964,0.748,3.045,2.969,0.606,0.152,0.459,"moderate, night, mixed days, snow/severe weather"
+3,11637,2652.252,0.009,19.453,0.0,0.34,8.803,0.0,0.111,0.131,"moderate, afternoon/evening, weekend/holiday, mild"
+0,10892,1535.883,0.0,0.12,1.0,0.299,7.35,0.0,0.085,0.13,"quiet, night, workday, mild"
