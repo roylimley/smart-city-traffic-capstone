@@ -1,0 +1,31 @@
+2026-12-01 13:17:10 | INFO     | __main__ | Command invoked: query with arguments {'datetime': '2017-06-01 08:00'}
+2026-12-01 13:17:10 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:10 | INFO     | __main__ | Command query completed
+2026-12-01 13:17:10 | INFO     | __main__ | Command invoked: query with arguments {'datetime': '2015-03-01 08:00'}
+2026-12-01 13:17:11 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:11 | WARNING  | __main__ | No record for 2015-03-01 08:00:00; nearest record is 2015-06-11 20:00:00
+2026-12-01 13:17:11 | INFO     | __main__ | Command query completed
+2026-12-01 13:17:11 | INFO     | __main__ | Command invoked: peaks with arguments {'top': 5, 'day_type': None}
+2026-12-01 13:17:11 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:11 | INFO     | __main__ | Command peaks completed
+2026-12-01 13:17:11 | INFO     | __main__ | Command invoked: compare with arguments {'year': 2017}
+2026-12-01 13:17:11 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:11 | INFO     | __main__ | Command compare completed
+2026-12-01 13:17:12 | INFO     | __main__ | Command invoked: recommend with arguments {'day_type': 'Weekday', 'start': 6, 'end': 20, 'weather': None}
+2026-12-01 13:17:12 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:12 | INFO     | __main__ | Command recommend completed
+2026-12-01 13:17:12 | INFO     | __main__ | Command invoked: recommend with arguments {'day_type': 'Weekday', 'start': 6, 'end': 20, 'weather': 'Snow'}
+2026-12-01 13:17:12 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:12 | INFO     | __main__ | Command recommend completed
+2026-12-01 13:17:13 | INFO     | __main__ | Command invoked: day with arguments {'date': '2017-12-25'}
+2026-12-01 13:17:13 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:13 | INFO     | __main__ | Command day completed
+2026-12-01 13:17:13 | INFO     | __main__ | Command invoked: query with arguments {'datetime': '2017-13-45 25:00'}
+2026-12-01 13:17:13 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:13 | ERROR    | __main__ | Invalid input for command 'query': Invalid date/time '2017-13-45 25:00'. Use the format YYYY-MM-DD HH:MM, e.g. 2017-06-01 08:00
+2026-12-01 13:17:13 | INFO     | __main__ | Command invoked: recommend with arguments {'day_type': 'Weekday', 'start': 25, 'end': 20, 'weather': None}
+2026-12-01 13:17:14 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:14 | ERROR    | __main__ | Invalid input for command 'recommend': --start must be an hour between 0 and 23 (got 25)
+2026-12-01 13:17:14 | INFO     | __main__ | Command invoked: day with arguments {'date': '2030-01-01'}
+2026-12-01 13:17:14 | INFO     | __main__ | Loaded processed data: 40575 rows x 56 columns
+2026-12-01 13:17:14 | ERROR    | __main__ | Invalid input for command 'day': No records for 2030-01-01. Data covers 2012-10-02 to 2018-09-30, with gaps.
