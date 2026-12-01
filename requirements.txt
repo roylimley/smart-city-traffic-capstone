@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scikit-learn>=1.3
+scipy>=1.10
+joblib>=1.3
+flask>=3.0
+# Optional but recommended (Part 3). Scripts detect them and fall back if missing.
+mlflow>=2.10
+shap>=0.44
+mlxtend>=0.23
