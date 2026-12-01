@@ -1,0 +1,35 @@
+2026-12-01 13:16:00 | INFO     | __main__ | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows x 9 columns
+2026-12-01 13:16:00 | INFO     | __main__ | Schema validated: all 9 expected columns present with numeric types where required
+2026-12-01 13:16:00 | WARNING  | __main__ | Standardised categorical text in 1730 rows (inconsistent case, e.g. 'Sky is Clear' -> 'sky is clear', 'SQUALLS' -> 'squalls')
+2026-12-01 13:16:00 | INFO     | __main__ | Categorical columns standardised: 11 weather_main values, 37 descriptions
+2026-12-01 13:16:00 | INFO     | __main__ | Parsed date_time: range 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-12-01 13:16:00 | WARNING  | __main__ | Removed 17 exact duplicate rows (identical in every column)
+2026-12-01 13:16:03 | WARNING  | __main__ | Removed 7612 rows that repeated an existing hour with a different weather tag (kept the most severe weather per hour)
+2026-12-01 13:16:03 | WARNING  | __main__ | Modified 1150 rows: holiday name copied from the midnight row to every hour of the same date (53 holiday dates)
+2026-12-01 13:16:03 | DEBUG    | __main__ | Month 01: temp median used for imputation = 265.480 (4 rows)
+2026-12-01 13:16:03 | DEBUG    | __main__ | Month 02: temp median used for imputation = 265.895 (6 rows)
+2026-12-01 13:16:03 | WARNING  | __main__ | Imputed 10 temp value(s) with the monthly median: outside plausible range 220.0-320.0 K (e.g. 0 K sensor errors)
+2026-12-01 13:16:03 | DEBUG    | __main__ | Month 07: rain_1h median used for imputation = 0.000 (1 rows)
+2026-12-01 13:16:03 | WARNING  | __main__ | Imputed 1 rain_1h value(s) with the monthly median: rainfall above 100 mm/h is physically implausible
+2026-12-01 13:16:03 | INFO     | __main__ | No snow_1h values outside the plausible range
+2026-12-01 13:16:03 | INFO     | __main__ | clouds_all values all within 0-100%
+2026-12-01 13:16:03 | INFO     | __main__ | traffic_volume values all within 0-10000
+2026-12-01 13:16:03 | WARNING  | __main__ | Flagged 20 daytime rows with traffic_volume < 100 as suspect_volume=1 (kept; probable sensor outage or road closure)
+2026-12-01 13:16:03 | INFO     | __main__ | Cleaning finished: 48204 rows in, 40575 rows out; 2 gaps longer than 7 days in the timeline
+2026-12-01 13:16:03 | INFO     | __main__ | Saved data/processed/traffic_clean.csv (40575 rows x 12 columns)
+2026-12-01 13:16:03 | INFO     | feature_engineering | Feature engineering input shape: 40575 rows x 12 columns
+2026-12-01 13:16:03 | INFO     | feature_engineering | Added 18 time features (incl. sin/cos cyclical encodings of hour, day of week, month)
+2026-12-01 13:16:03 | INFO     | feature_engineering | Added weather features: temp_c, 5 indicators, severity score and 11 one-hot columns
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Weather severity mapping: {'Clear': 0, 'Clouds': 0, 'Haze': 1, 'Smoke': 1, 'Mist': 1, 'Drizzle': 1, 'Fog': 2, 'Rain': 2, 'Snow': 3, 'Squall': 4, 'Thunderstorm': 4}
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Standardised temp_c: mean=8.2322 std=13.0937
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Standardised clouds_all: mean=44.2022 std=38.6818
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Min-max scaled temp_c: min=-29.7600 max=36.9200
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Min-max scaled rain_1h: min=0.0000 max=55.6300
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Min-max scaled clouds_all: min=0.0000 max=100.0000
+2026-12-01 13:16:03 | INFO     | feature_engineering | Added scaled features: z-scores (temp_c, clouds_all), min-max (temp_c, rain_1h, clouds_all) and log1p(rain_1h)
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Congestion quartile thresholds: Q1=1248.5 Q2=3427.0 Q3=4952.0
+2026-12-01 13:16:03 | DEBUG    | feature_engineering | Congestion category counts: {'High': 10145, 'Medium': 10144, 'Low': 10144, 'Severe': 10142}
+2026-12-01 13:16:03 | INFO     | feature_engineering | Added targets: congestion_category (quartile-based), congestion_level, is_congested (>5500 veh/h, 15.1% of hours)
+2026-12-01 13:16:03 | INFO     | feature_engineering | Feature engineering output shape: 40575 rows x 56 columns (44 new)
+2026-12-01 13:16:04 | INFO     | __main__ | Saved data/processed/traffic_features.csv (40575 rows x 56 columns)
+2026-12-01 13:16:04 | INFO     | __main__ | Pipeline completed successfully
