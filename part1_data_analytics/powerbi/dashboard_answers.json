@@ -1,0 +1,166 @@
+{
+  "rows": 48204,
+  "columns_raw": 9,
+  "columns_after_power_query": 16,
+  "true_null_values": 0,
+  "holiday_text_None_rows": 48143,
+  "temp_zero_kelvin_rows": 10,
+  "rain_over_100mm_rows": 1,
+  "exact_duplicate_rows": 17,
+  "repeated_timestamps": 7629,
+  "traffic_category_counts": {
+    "Low": 31237,
+    "Medium": 9867,
+    "High": 7100
+  },
+  "kpi_total_hours_analysed_rows": 48204,
+  "kpi_distinct_hours": 40575,
+  "kpi_average_traffic_volume": 3259.8,
+  "kpi_average_temperature_c": 8.11,
+  "daily_avg_by_year": {
+    "2015": 3233.0,
+    "2016": 3199.0,
+    "2017": 3348.0
+  },
+  "hourly_2017": {
+    "0": 921.0,
+    "1": 547.0,
+    "2": 398.0,
+    "3": 382.0,
+    "4": 736.0,
+    "5": 2173.0,
+    "6": 4305.0,
+    "7": 4880.0,
+    "8": 4716.0,
+    "9": 4489.0,
+    "10": 4260.0,
+    "11": 4546.0,
+    "12": 4804.0,
+    "13": 4794.0,
+    "14": 4983.0,
+    "15": 5316.0,
+    "16": 5798.0,
+    "17": 5470.0,
+    "18": 4387.0,
+    "19": 3406.0,
+    "20": 2938.0,
+    "21": 2773.0,
+    "22": 2322.0,
+    "23": 1558.0
+  },
+  "hourly_2017_peak_hour": 16,
+  "hourly_2017_lowest_hour": 3,
+  "weather_avg_volume": {
+    "Clouds": {
+      "avg": 3618.4,
+      "hours": 15164
+    },
+    "Haze": {
+      "avg": 3502.1,
+      "hours": 1360
+    },
+    "Rain": {
+      "avg": 3317.9,
+      "hours": 5672
+    },
+    "Drizzle": {
+      "avg": 3290.7,
+      "hours": 1821
+    },
+    "Smoke": {
+      "avg": 3237.7,
+      "hours": 20
+    },
+    "Clear": {
+      "avg": 3055.9,
+      "hours": 13391
+    },
+    "Snow": {
+      "avg": 3016.8,
+      "hours": 2876
+    },
+    "Thunderstorm": {
+      "avg": 3001.6,
+      "hours": 1034
+    },
+    "Mist": {
+      "avg": 2933.0,
+      "hours": 5950
+    },
+    "Fog": {
+      "avg": 2703.7,
+      "hours": 912
+    },
+    "Squall": {
+      "avg": 2061.8,
+      "hours": 4
+    }
+  },
+  "weather_highest": "Clouds",
+  "weather_lowest": "Squall",
+  "weather_difference": 1556.7,
+  "weather_highest_ignoring_rare(<100h)": "Clouds",
+  "weather_lowest_ignoring_rare(<100h)": "Fog",
+  "weather_difference_ignoring_rare": 914.7,
+  "avg_volume_by_5C_band": {
+    "(-30, -25]": {
+      "avg": 1910.0,
+      "hours": 118
+    },
+    "(-25, -20]": {
+      "avg": 2588.0,
+      "hours": 726
+    },
+    "(-20, -15]": {
+      "avg": 2992.0,
+      "hours": 1494
+    },
+    "(-15, -10]": {
+      "avg": 2960.0,
+      "hours": 2109
+    },
+    "(-10, -5]": {
+      "avg": 3036.0,
+      "hours": 3219
+    },
+    "(-5, 0]": {
+      "avg": 2984.0,
+      "hours": 5697
+    },
+    "(0, 5]": {
+      "avg": 3287.0,
+      "hours": 6925
+    },
+    "(5, 10]": {
+      "avg": 3205.0,
+      "hours": 4393
+    },
+    "(10, 15]": {
+      "avg": 3216.0,
+      "hours": 5739
+    },
+    "(15, 20]": {
+      "avg": 3098.0,
+      "hours": 7810
+    },
+    "(20, 25]": {
+      "avg": 3497.0,
+      "hours": 6609
+    },
+    "(25, 30]": {
+      "avg": 4404.0,
+      "hours": 2953
+    },
+    "(30, 35]": {
+      "avg": 4781.0,
+      "hours": 395
+    }
+  },
+  "highest_traffic_temperature_band_c": "(30, 35]",
+  "temperature_outliers": {
+    "zero_kelvin_rows": 10,
+    "zero_or_near_zero_volume_rows": 60,
+    "coldest_valid_c": -29.8,
+    "hottest_c": 36.9
+  }
+}

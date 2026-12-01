@@ -1,0 +1,29 @@
+// Part 1, Task 4 - DAX measures (Modeling > New measure, one at a time)
+
+Total Hours Analysed = COUNTROWS ( Traffic )
+
+Distinct Hours = DISTINCTCOUNT ( Traffic[date_time] )
+
+Avg Traffic = AVERAGE ( Traffic[traffic_volume] )
+
+Avg Temperature (C) = AVERAGE ( Traffic[Temperature (C)] )   // blanks (0 K errors) are ignored
+
+Congestion Rate = DIVIDE ( CALCULATE ( COUNTROWS ( Traffic ), Traffic[traffic_volume] > 5500 ), COUNTROWS ( Traffic ) )
+
+Weather Gap (Max - Min) =
+VAR ByWeather =
+    ADDCOLUMNS ( VALUES ( Traffic[weather_main] ), "@avg", CALCULATE ( AVERAGE ( Traffic[traffic_volume] ) ) )
+RETURN
+    MAXX ( ByWeather, [@avg] ) - MINX ( ByWeather, [@avg] )
+
+Highest Traffic Weather =
+VAR TopWeather =
+    TOPN ( 1, VALUES ( Traffic[weather_main] ), CALCULATE ( AVERAGE ( Traffic[traffic_volume] ) ), DESC )
+RETURN
+    CONCATENATEX ( TopWeather, Traffic[weather_main], ", " )
+
+Lowest Traffic Weather =
+VAR LowWeather =
+    TOPN ( 1, VALUES ( Traffic[weather_main] ), CALCULATE ( AVERAGE ( Traffic[traffic_volume] ) ), ASC )
+RETURN
+    CONCATENATEX ( LowWeather, Traffic[weather_main], ", " )
