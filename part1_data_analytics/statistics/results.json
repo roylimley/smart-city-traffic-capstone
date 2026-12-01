@@ -1,0 +1,143 @@
+{
+  "descriptive_statistics_raw": {
+    "n": 48204,
+    "mean": 3259.82,
+    "median": 3380.0,
+    "std_sample": 1986.86,
+    "variance_sample": 3947615.32,
+    "min": 0,
+    "max": 7280,
+    "range": 7280,
+    "q1": 1193.0,
+    "q3": 4933.0,
+    "iqr": 3740.0,
+    "coefficient_of_variation_pct": 61.0,
+    "skewness": -0.089
+  },
+  "correlation_temp_volume_raw": {
+    "pearson_r": 0.1303,
+    "pearson_p_value": 1.636465145897604e-181,
+    "r_squared": 0.017,
+    "spearman_rho": 0.1329,
+    "spearman_p_value": 9.719743041566793e-189
+  },
+  "correlation_temp_volume_without_0K": {
+    "pearson_r": 0.1323,
+    "pearson_p_value": 4.711844607327639e-187,
+    "r_squared": 0.0175,
+    "spearman_rho": 0.1326,
+    "spearman_p_value": 6.804941254152572e-188
+  },
+  "probability_raw": {
+    "n_rows": 48204,
+    "congested_hours": 7100,
+    "P(Congestion)": 0.1473,
+    "P(Clear)": 0.2778,
+    "P(Congestion AND Clear)": 0.0366,
+    "P(Congestion) x P(Clear)": 0.0409,
+    "independence_difference": -0.0043,
+    "P(Clear | Congestion)": 0.2483,
+    "P(High temp)": 0.2438,
+    "P(High temp | Congestion)": 0.263,
+    "P(Congestion | Clear)": 0.1317,
+    "P(Congestion | Clouds)": 0.1709,
+    "odds_table": {
+      "clear_congested": 1763,
+      "clear_not": 11628,
+      "clouds_congested": 2592,
+      "clouds_not": 12572
+    },
+    "odds_clear": 0.1516,
+    "odds_clouds": 0.2062,
+    "odds_ratio_clear_vs_clouds": 0.7354,
+    "odds_ratio_95ci": [
+      0.6887,
+      0.7852
+    ],
+    "chi2_congestion_vs_clear": 35.92,
+    "chi2_p_value": 2.0588343402265796e-09
+  },
+  "sensitivity_clean_unique_hours": {
+    "descriptive_statistics": {
+      "n": 40565,
+      "mean": 3291.14,
+      "median": 3429.0,
+      "std_sample": 1984.65,
+      "variance_sample": 3938818.39,
+      "min": 0,
+      "max": 7280,
+      "range": 7280,
+      "q1": 1250.0,
+      "q3": 4952.0,
+      "iqr": 3702.0,
+      "coefficient_of_variation_pct": 60.3,
+      "skewness": -0.108
+    },
+    "correlation": {
+      "pearson_r": 0.1393,
+      "pearson_p_value": 8.609363121315916e-175,
+      "r_squared": 0.0194,
+      "spearman_rho": 0.1401,
+      "spearman_p_value": 5.750328928239624e-177
+    },
+    "probability": {
+      "n_rows": 40565,
+      "congested_hours": 6107,
+      "P(Congestion)": 0.1505,
+      "P(Clear)": 0.3292,
+      "P(Congestion AND Clear)": 0.0434,
+      "P(Congestion) x P(Clear)": 0.0496,
+      "independence_difference": -0.0061,
+      "P(Clear | Congestion)": 0.2885,
+      "P(High temp)": 0.2595,
+      "P(High temp | Congestion)": 0.2782,
+      "P(Congestion | Clear)": 0.1319,
+      "P(Congestion | Clouds)": 0.1711,
+      "odds_table": {
+        "clear_congested": 1762,
+        "clear_not": 11594,
+        "clouds_congested": 2587,
+        "clouds_not": 12536
+      },
+      "odds_clear": 0.152,
+      "odds_clouds": 0.2064,
+      "odds_ratio_clear_vs_clouds": 0.7364,
+      "odds_ratio_95ci": [
+        0.6897,
+        0.7864
+      ],
+      "chi2_congestion_vs_clear": 53.78,
+      "chi2_p_value": 2.2395433061756561e-13
+    }
+  },
+  "probability_daytime_7_to_18": {
+    "n_rows": 23877,
+    "congested_hours": 6239,
+    "P(Congestion)": 0.2613,
+    "P(Clear)": 0.2406,
+    "P(Congestion AND Clear)": 0.0623,
+    "P(Congestion) x P(Clear)": 0.0629,
+    "independence_difference": -0.0006,
+    "P(Clear | Congestion)": 0.2383,
+    "P(High temp)": 0.2926,
+    "P(High temp | Congestion)": 0.2898,
+    "P(Congestion | Clear)": 0.2589,
+    "P(Congestion | Clouds)": 0.2758,
+    "odds_table": {
+      "clear_congested": 1487,
+      "clear_not": 4257,
+      "clouds_congested": 2400,
+      "clouds_not": 6302
+    },
+    "odds_clear": 0.3493,
+    "odds_clouds": 0.3808,
+    "odds_ratio_clear_vs_clouds": 0.9172,
+    "odds_ratio_95ci": [
+      0.8505,
+      0.9891
+    ],
+    "chi2_congestion_vs_clear": 0.21,
+    "chi2_p_value": 0.6444069717073617
+  },
+  "share_of_clear_hours_at_night": 0.5711
+}
