@@ -1,0 +1,12 @@
+batch,rows,mae,reference_mae,mae_ratio,psi_temp_c,psi_hour,psi_weather_severity,psi_clouds_all,psi_is_workday,max_psi,status,reasons
+2018-01,742,325.1,252.7,1.29,0.043,0.001,0.063,1.33,0.0,1.33,ALERT / Requires investigation,PSI clouds_all=1.33; MAE 1.29x reference
+2018-02,672,260.0,232.6,1.12,0.13,0.001,0.079,0.493,0.0,0.493,PASS / Normal,watch: PSI clouds_all=0.49
+2018-03,733,234.1,211.1,1.11,0.535,0.002,0.181,0.026,0.001,0.535,ALERT / Requires investigation,PSI temp_c=0.54
+2018-04,720,294.6,202.9,1.45,0.578,0.001,0.423,0.2,0.0,0.578,ALERT / Requires investigation,PSI temp_c=0.58; MAE 1.45x reference; watch: PSI weather_severity=0.42
+2018-05,743,182.7,198.8,0.92,0.536,0.0,0.071,0.167,0.001,0.536,ALERT / Requires investigation,PSI temp_c=0.54
+2018-06,719,180.5,188.7,0.96,0.259,0.001,0.05,1.861,0.0,1.861,ALERT / Requires investigation,PSI clouds_all=1.86; watch: PSI temp_c=0.26
+2018-07,744,234.8,283.8,0.83,0.022,0.0,0.03,0.629,0.0,0.629,ALERT / Requires investigation,PSI clouds_all=0.63
+2018-08,740,181.9,193.5,0.94,0.142,0.0,0.241,1.314,0.001,1.314,ALERT / Requires investigation,PSI clouds_all=1.31
+2018-09,720,200.7,233.7,0.86,0.105,0.001,0.115,0.389,0.012,0.389,PASS / Normal,watch: PSI clouds_all=0.39
+SIMULATED: temp sensor +12°C,720,240.1,233.7,1.03,3.169,0.001,0.115,0.389,0.012,3.169,ALERT / Requires investigation,PSI temp_c=3.17; watch: PSI clouds_all=0.39
+SIMULATED: demand +30%,720,1025.5,233.7,4.39,0.105,0.001,0.115,0.389,0.012,0.389,ALERT / Requires investigation,MAE 4.39x reference; watch: PSI clouds_all=0.39

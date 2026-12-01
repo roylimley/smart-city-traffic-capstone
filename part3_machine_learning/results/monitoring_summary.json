@@ -1,0 +1,9 @@
+{
+  "model": "v3 hist_gradient_boosting",
+  "latest_batch": "2018-09",
+  "status": "PASS / Normal",
+  "reasons": "watch: PSI clouds_all=0.39",
+  "real_batches_checked": 9,
+  "real_batches_alerting": 7,
+  "simulated_batches_alerting": 2
+}

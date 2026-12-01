@@ -1,0 +1,193 @@
+[
+  {
+    "request": "GET /health",
+    "body": null,
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "risk_model": "v3 hist_gradient_boosting",
+      "status": "ok",
+      "volume_model": "v3 hist_gradient_boosting"
+    }
+  },
+  {
+    "request": "POST /predict/volume",
+    "body": {
+      "datetime": "2018-10-03 08:00",
+      "weather": "Clear",
+      "temp_c": 9
+    },
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "datetime": "2018-10-03 08:00",
+      "model_version": "v3",
+      "predicted_volume": 5860,
+      "traffic_category": "High"
+    }
+  },
+  {
+    "request": "POST /predict/volume",
+    "body": {
+      "datetime": "2018-10-06 08:00",
+      "weather": "Clear",
+      "temp_c": 9
+    },
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "datetime": "2018-10-06 08:00",
+      "model_version": "v3",
+      "predicted_volume": 3101,
+      "traffic_category": "Low"
+    }
+  },
+  {
+    "request": "POST /predict/volume",
+    "body": {
+      "datetime": "2018-12-12 17:00",
+      "weather": "Snow",
+      "temp_c": -8,
+      "snow_mm": 0.3
+    },
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "datetime": "2018-12-12 17:00",
+      "model_version": "v3",
+      "predicted_volume": 5331,
+      "traffic_category": "Medium"
+    }
+  },
+  {
+    "request": "POST /predict/risk",
+    "body": {
+      "datetime": "2018-12-12 17:00",
+      "weather": "Snow",
+      "temp_c": -8
+    },
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "datetime": "2018-12-12 17:00",
+      "high_risk": true,
+      "high_risk_probability": 0.995,
+      "model_version": "v3",
+      "note": "Proxy label (high congestion + severe/low-visibility weather), not real accident data"
+    }
+  },
+  {
+    "request": "POST /predict/risk",
+    "body": {
+      "datetime": "2018-12-12 03:00",
+      "weather": "Clear",
+      "temp_c": -8
+    },
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "datetime": "2018-12-12 03:00",
+      "high_risk": false,
+      "high_risk_probability": 0.0,
+      "model_version": "v3",
+      "note": "Proxy label (high congestion + severe/low-visibility weather), not real accident data"
+    }
+  },
+  {
+    "request": "POST /recommend",
+    "body": {
+      "date": "2018-10-03",
+      "earliest": 6,
+      "latest": 20,
+      "duration": 1,
+      "weather": "Clear"
+    },
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "avoid_window": {
+        "avg_predicted_volume": 6441.0,
+        "end": 17,
+        "max_congestion_risk": 0.943,
+        "score": 1.3303,
+        "start": 16
+      },
+      "best_windows": [
+        {
+          "avg_predicted_volume": 2940.0,
+          "end": 21,
+          "max_congestion_risk": 0.0,
+          "score": 0.392,
+          "start": 20
+        },
+        {
+          "avg_predicted_volume": 3403.0,
+          "end": 20,
+          "max_congestion_risk": 0.0,
+          "score": 0.4537333333333333,
+          "start": 19
+        },
+        {
+          "avg_predicted_volume": 4540.0,
+          "end": 11,
+          "max_congestion_risk": 0.0,
+          "score": 0.6053333333333333,
+          "start": 10
+        }
+      ],
+      "date": "2018-10-03",
+      "day_type": "Weekday",
+      "model_version": "v3 hist_gradient_boosting",
+      "recommendation": "For a weekday journey on Wednesday 03 October 2018, consider travelling between 8:00 PM and 9:00 PM, when traffic is expected to be light (about 2,940 vehicles/hour). Avoid 4:00 PM\u20135:00 PM, which is expected to be heavy (about 6,441 vehicles/hour). The recommended window has about 54% less traffic.",
+      "weather": "Clear"
+    }
+  },
+  {
+    "request": "GET /monitoring/status",
+    "body": null,
+    "status": 200,
+    "expected": 200,
+    "pass": true,
+    "response": {
+      "latest_batch": "2018-09",
+      "model": "v3 hist_gradient_boosting",
+      "real_batches_alerting": 7,
+      "real_batches_checked": 9,
+      "reasons": "watch: PSI clouds_all=0.39",
+      "simulated_batches_alerting": 2,
+      "status": "PASS / Normal"
+    }
+  },
+  {
+    "request": "POST /predict/volume",
+    "body": {
+      "datetime": "03/10/2018 8am"
+    },
+    "status": 400,
+    "expected": 400,
+    "pass": true,
+    "response": {
+      "error": "datetime must be in the format YYYY-MM-DD HH:MM"
+    }
+  },
+  {
+    "request": "POST /predict/volume",
+    "body": {
+      "datetime": "2018-10-03 08:00",
+      "weather": "Tornado"
+    },
+    "status": 400,
+    "expected": 400,
+    "pass": true,
+    "response": {
+      "error": "Unknown weather 'Tornado'. Choose from: Clear, Clouds, Drizzle, Fog, Haze, Mist, Rain, Smoke, Snow, Squall, Thunderstorm"
+    }
+  }
+]
